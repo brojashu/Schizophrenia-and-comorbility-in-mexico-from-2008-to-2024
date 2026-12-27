@@ -1,0 +1,31 @@
+# Keep individual-level SAEH data and local output files out of Git.
+/data/raw/*
+/data/intermediate/*
+/data/processed/*
+!/data/raw/.gitkeep
+!/data/intermediate/.gitkeep
+!/data/processed/.gitkeep
+*.dta
+*.dtas
+*.ster
+*.csv
+*.tsv
+*.parquet
+*.arrow
+*.feather
+*.RData
+*.rds
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.smcl
+*.log
+*.pdf
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+# Review and explicitly allow any aggregate, non-sensitive export before committing.
