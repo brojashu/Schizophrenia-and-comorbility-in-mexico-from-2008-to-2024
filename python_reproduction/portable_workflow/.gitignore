@@ -1,0 +1,28 @@
+# Data, private evidence and local outputs
+data/
+reproduccion_python*/
+validacion_previa/
+logs/
+*.dta
+*.dtas
+*.ster
+*.smcl
+*.csv
+*.xlsx
+*.zip
+*.rds
+*.RData
+*.rdata
+*.parquet
+*.pkl
+*.pickle
+*.pdf
+*.png
+*.svg
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+# The conversion manifest contains only script names and hashes.
+!/path_conversion_manifest.csv
