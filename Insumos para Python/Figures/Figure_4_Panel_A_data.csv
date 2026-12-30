@@ -1,0 +1,5 @@
+"modelo","estimacion","inferior","superior","etiqueta"
+"M0. Unadjusted",6.446109,4.817443,8.62539,"6.45 (4.82-8.63)"
+"M1. Demographic",2.43649,1.701321,3.489338,"2.44 (1.70-3.49)"
+"M2. Demographic and temporal",2.108357,1.528331,2.908514,"2.11 (1.53-2.91)"
+"M3. Diagnostic position",0.8548164,0.6892268,1.06019,"0.85 (0.69-1.06)"

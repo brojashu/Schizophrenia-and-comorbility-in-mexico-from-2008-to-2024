@@ -1,0 +1,7 @@
+"posicion","multimorbilidad","estimacion","inferior","superior","etiqueta"
+"Principal only","Without multimorbidity",0.3282,0.1848,0.5823,"0.33%"
+"Principal only","With multimorbidity",0.9336,0.4406,1.9674,"0.93%"
+"Secondary only","Without multimorbidity",8.9146,8.2393,9.6395,"8.91%"
+"Secondary only","With multimorbidity",6.8046,5.6313,8.2011,"6.80%"
+"Both","Without multimorbidity",0.3491,0.1905,0.6389,"0.35%"
+"Both","With multimorbidity",6.1996,2.108,16.8644,"6.20%"
